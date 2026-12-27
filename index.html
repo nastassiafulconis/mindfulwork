@@ -319,7 +319,6 @@ document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click
 (() => {
   let l = new URLSearchParams(location.search).get('lang');
   if (!l) { try { l = localStorage.getItem('lang'); } catch (e) {} }
-  if (!l) l = (navigator.language || '').toLowerCase().startsWith('fr') ? 'fr' : 'en';
   setLang(l === 'en' ? 'en' : 'fr', false);
 })();
 
